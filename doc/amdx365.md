@@ -118,5 +118,6 @@ curl http://127.0.0.1:8000/v1/chat/completions \
   }'
 ````
 
+- Tailscale
 - 安装 docker
 - 安装运行配置 open webui
